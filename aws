@@ -1,0 +1,5 @@
+Where to find it?
+1. Open Microsoft Authenticator.
+2. Find the newly added Personal-AWS-MFA account.
+3. You should see a 6-digit number (for example, 123456 — just an illustration).
+4. This number changes approximately every 30 seconds.
